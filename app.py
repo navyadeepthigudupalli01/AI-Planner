@@ -312,4 +312,7 @@ with gr.Blocks(title="AI Planner", theme=theme, css=custom_css) as demo:
         outputs=[notes_log, schedule_table, download_btn, audio_input, text_input]
     )
 
-demo.launch()
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 7860))
+)
