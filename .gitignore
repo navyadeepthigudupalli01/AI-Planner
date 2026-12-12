@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+running_plan.json
+.DS_Store
+SampleAudio*.m4a
+test.py
+transcribe.py
+planner.py
+.gradio/
